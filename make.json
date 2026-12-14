@@ -1,4 +1,9 @@
 {
+  "components": [
+    "Color with Classes",
+    "SVG with Classes",
+    "UI with Classes"
+  ],
   "postBuild": {
     "buildNumber": true, 
     "owner": "VDL", 
