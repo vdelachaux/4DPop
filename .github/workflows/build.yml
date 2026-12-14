@@ -70,14 +70,11 @@ jobs:
             if ([string]::IsNullOrWhiteSpace($github)) {
               continue
             }
-            if ($depName -eq "4DPop") {
-              continue
-            }
             $repo = $github.Split("/")[-1]
             $zip = "$repo.zip"
             $url = "https://github.com/$github/raw/main/BUILD/$zip"
             Invoke-WebRequest -Uri $url -OutFile $zip
-            echo "➡️ "$depName
+            echo $depName
             if ($depName -eq "4DPop") {
               Remove-Item -Recurse -Force "Components/4DPop.4dbase" -ErrorAction SilentlyContinue
               New-Item -ItemType Directory -Path "Components/4DPop.4dbase" -Force | Out-Null
