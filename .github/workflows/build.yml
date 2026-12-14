@@ -70,6 +70,9 @@ jobs:
             if ([string]::IsNullOrWhiteSpace($github)) {
               continue
             }
+            if ($depName -eq "4DPop") {
+              continue
+            }
             $repo = $github.Split("/")[-1]
             $zip = "$repo.zip"
             $url = "https://github.com/$github/raw/main/BUILD/$zip"
