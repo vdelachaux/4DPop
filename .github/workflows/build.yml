@@ -15,7 +15,7 @@ jobs:
   build:
     strategy:
       matrix:
-        os: [windows-latest]
+        os: [ windowss-latest, maco-latest ]
     runs-on: ${{ matrix.os }}
 
     steps:
