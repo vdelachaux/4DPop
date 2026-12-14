@@ -8,6 +8,10 @@
 		"UI with Classes": {
 			"github": "vdelachaux/UI-with-Classes",
 			"version": "4d"
+		},
+		"Color with Classes": {
+			"github": "vdelachaux/Color-with-Classes",
+			"version": "4d"
 		}
 	}
 }
