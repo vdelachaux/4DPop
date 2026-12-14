@@ -81,3 +81,5 @@ DEV/
 __Components
 /Components
 .DS_Store
+buildApp.xml
+Settings/buildApp.4DSettings

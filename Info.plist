@@ -6,7 +6,7 @@
     <key>NSHumanReadableCopyright</key>
     <string>©vdl 2007-2026</string>
     <key>CFBundleVersion</key>
-    <string>312</string>
+    <string>314</string>
     <key>CFBundleDisplayName</key>
     <string>4DPop</string>
     <key>CFBundleShortVersionString</key>
@@ -14,7 +14,7 @@
     <key>CFBundleGetInfoString</key>
     <string>21.2</string>
     <key>CFBundleLongVersionString</key>
-    <string>21.2 (311)</string>
+    <string>21.2 (313)</string>
     <key>CFBundleName</key>
     <string>4DPop</string>
   </dict>

@@ -314,6 +314,7 @@ Function _map($value : Text) : Variant
 			
 			var $t : Time
 			XML DECODE:C1091($value; $t)
+			return $t
 			
 			// TODO:Manage AM/PM
 			//var $sep : Text
@@ -362,7 +363,6 @@ Function _debugerSafe($that : Object; $method; $type : Integer) : Variant
 				return $that[$method]()
 				
 			End if 
-			//return $that[$method]()
 			
 			//______________________________________________________
 		: ($type=Is boolean:K8:9)

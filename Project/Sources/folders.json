@@ -2,7 +2,8 @@
 	"# 🚧 DEV": {
 		"methods": [
 			"00 DISPLAY STRIP",
-			"00_test"
+			"00_test",
+			"UPDATE BUILD SETTINGS"
 		]
 	},
 	"#️⃣ API": {

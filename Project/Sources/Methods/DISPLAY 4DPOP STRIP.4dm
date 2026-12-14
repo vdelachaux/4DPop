@@ -3,13 +3,14 @@
 // Created 01/12/06 by Vincent de Lachaux
 // ----------------------------------------------------
 var $p:=Current process:C322
-var $matrix:=Structure file:C489=Structure file:C489(*)
+var $isMatrix:=Structure file:C489=Structure file:C489(*)
+var $processName:="$4DPop"
 
-If (Process info:C1843($p).name="$4DPop")
+If (Process info:C1843($p).name=$processName)
 	
 	var strip : cs:C1710._strip
 	
-	If ($matrix)
+	If ($isMatrix)
 		
 		CLEAR VARIABLE:C89(strip)
 		
@@ -32,14 +33,14 @@ If (Process info:C1843($p).name="$4DPop")
 End if 
 
 // Create a new process
-If ($matrix)
+If ($isMatrix)
 	
 	// Display the process creation so that you can trace it in case of an error
-	$p:=New process:C317("DISPLAY 4DPOP STRIP"; 0; "$4DPop"; *)
+	$p:=New process:C317("DISPLAY 4DPOP STRIP"; 0; $processName; *)
 	
 Else 
 	
 	// The strip will appear at the appropriate time
-	HIDE PROCESS:C324(New process:C317("DISPLAY 4DPOP STRIP"; 0; "$4DPop"; *))
+	HIDE PROCESS:C324(New process:C317("DISPLAY 4DPOP STRIP"; 0; $processName; *))
 	
 End if 

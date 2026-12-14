@@ -4,41 +4,35 @@
 // ID[D453BF9A8D4B40BCB95F778613DC853F]
 // Created 16-7-2013 by Vincent de Lachaux
 // ----------------------------------------------------
-// Description:
-// Automatic management of the 4DPop palette
-// ----------------------------------------------------
 #DECLARE($eventCode : Integer)
+
+var $isCompiled:=Is compiled mode:C492
 
 Case of 
 		
-		//________________________________________
+		// ________________________________________
 	: ($eventCode=On before host database startup:K74:3)
 		
-		If (Is compiled mode:C492)
+		If ($isCompiled)
 			
 			// Define the global error handler
 			ON ERR CALL:C155("noError"; ek global:K92:2)
 			
 		End if 
 		
-		//________________________________________
+		// ________________________________________
 	: ($eventCode=On after host database startup:K74:4)
 		
-		If (Not:C34(Is compiled mode:C492))
+		If (Not:C34($isCompiled))
 			
-			ARRAY TEXT:C222($componentsArray; 0)
-			COMPONENT LIST:C1001($componentsArray)
+			// Define embedded quickOpen actions
+			Try(EXECUTE METHOD:C1007("INSTALL ACTIONS"))
 			
-			If (Find in array:C230($componentsArray; "4DPop QuickOpen")>0)
-				
-				EXECUTE METHOD:C1007("INSTALL ACTIONS")
-				
-			End if 
 		End if 
 		
-		EXECUTE METHOD:C1007("DISPLAY 4DPOP STRIP")
+		DISPLAY 4DPOP STRIP
 		
-		//________________________________________
+		// ________________________________________
 	: ($eventCode=On before host database exit:K74:5)
 		
 		If (Not:C34(Undefined:C82(strip)))
@@ -47,10 +41,10 @@ Case of
 			
 		End if 
 		
-		//________________________________________
+		// ________________________________________
 	: ($eventCode=On after host database exit:K74:6)
 		
 		//
 		
-		//________________________________________
+		// ________________________________________
 End case 

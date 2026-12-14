@@ -154,7 +154,7 @@
 		</data>
 		<key>Resources/InfoPlist.strings</key>
 		<data>
-		i1KT5qcKQNYjj1CVf76T404Fg5M=
+		QvtiGVqwgJgLV7lSx5zatznUhxI=
 		</data>
 		<key>Resources/Skins/4D/Background.png</key>
 		<data>
@@ -421,20 +421,20 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			U2NkxXfd2tPDetdgxeDF2qhvSQs=
+			dlEvIk7nkIV1F60Pd+qjOCwFS48=
 			</data>
 			<key>requirement</key>
-			<string>identifier "4DPop.4DZ" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: Vincent de Lachaux (99U8H5L528)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
+			<string>identifier "4DPop.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
 		</dict>
 		<key>Libraries/lib4d-arm64.dylib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			LYjR7zhK3nVWnkQDMDdlVILDnFM=
+			lv5pDhIZP7sJAu/QfaJlrAEFSak=
 			</data>
 			<key>hash2</key>
 			<data>
-			dMuyCpIYDhWnz6yCMIp7bwOP/8Ljz1xKTgb+Rd8PfJ8=
+			yCWZnmS2bomrwmrgGd17/kI9bnLmjA1DkTW5sOmAFoE=
 			</data>
 		</dict>
 		<key>Resources/4DPop Family.json</key>
@@ -848,11 +848,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			i1KT5qcKQNYjj1CVf76T404Fg5M=
+			QvtiGVqwgJgLV7lSx5zatznUhxI=
 			</data>
 			<key>hash2</key>
 			<data>
-			Ju8WKEs+GqFOvvMYaDwdBYuHuCfWHDVZk2XlE6Oia9E=
+			cxjOXsN/xe499rc0h3B0LuStAkVskIe47Nc+AVRQ2so=
 			</data>
 		</dict>
 		<key>Resources/Skins/4D/Background.png</key>

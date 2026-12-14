@@ -111,7 +111,7 @@
 
 `4DPop` is a series of productivity components grouped into a toolbar that integrates perfectly with the 4D development environment. 
 
-![strip]
+![strip][]
 
 [4D TN Spotlight](https://vimeo.com/3750045)
 
@@ -139,7 +139,7 @@ You can enhance `4DPop` with [your own components](#how-to), and you are also ab
 
 # <a name="collection">The complete collection</a>
 
-| Name| Last release | Build status | 
+|Name|Last release|Build status|
 |:------:|--------------|--------------|
 |**4DPop**|[![release][release-shield]][release-url]|[![release][build-shield]][build-url]
 |[**AppMaker**][AppMaker-url]|[![release][AppMaker-release-shield]][AppMaker-release-url]|[![release][AppMaker-build-shield]][AppMaker-build-url]
@@ -158,10 +158,9 @@ You can enhance `4DPop` with [your own components](#how-to), and you are also ab
 |[**Window**][Window-url]|[![release][Window-release-shield]][Window-release-url]|[![release][Window-build-shield]][Window-build-url]
 |[**XLIFF-Pro**][XLIFF-Pro-url]|[![release][XLIFF-Pro-release-shield]][XLIFF-Pro-release-url]|[![release][XLIFF-Pro-build-shield]][XLIFF-Pro-build-url]
 
->  📌 Click on a component name in the "Repository" column above to access its repository, where the source code is available.
->     
->  📌 Click on the `Release` tag of each component above to access its latest revision.
-
+>     📌 Click on a component name in the "Repository" column above to access its repository, where the source code is available.
+> 
+>     📌 Click on the `Release` tag of each component above to access its latest revision.
 
 # <a name="installation">Installation</a>
 
@@ -175,15 +174,15 @@ All the components in the 4DPop collection are compatible with the [Project depe
 
 Go to the `Design` > `Project Dependencies` menu, switch to the `GitHub` tab and type `vdelachaux/4DPop`.<br>Set `Dependency Rule` to `Follow 4D version`.
 
-![install]
+![install][]
 
 You can simply integrate one or components of the 4DPop collection into your project by adding `vdelachaux/4DPop{-name}` as the repository address in the dedicated dialog box. **This way, you can benefit from updates over time**.
 
 You can download a pre-configured `dependencies.json` file for the complete collection [**here**](./dependencies.json) and place it in the `Sources` folder of your project.
 
->📍The project's dependency manager ensures that you are always using the latest available version of the components.
->
->📍No more notarisation problems with this installation method!
+>  📍The project's dependency manager ensures that you are always using the latest available version of the components.
+>  
+> 📍No more notarisation problems with this installation method!
 
 ## Earlier versions of 4D or binary database
 
@@ -195,16 +194,16 @@ You can download a pre-configured `dependencies.json` file for the complete coll
 4. Open the structure settings dialog and go to the `Security` page to activate, if any, the option `Execute "On Host Database Event" Method of the component`
 5. Reopen the database, the strip is displayed in the lower left corner of the screen in Design mode.
 
-	\* For a binary database, the `Components` folder must be located next to the structure file of your database (".4db").    
+	\* For a binary database, the `Components` folder must be located next to the structure file of your database (".4db").  
 	\** On `macOS`, the component is a package whose ".4dbase" extension is not necessarily visible depending on your display preference settings.
 
->📍It is always preferable to use an alias file (macOS) or shortcut file (Windows) instead of the component and thus store the originals in a single copy. Updates will be simplified especially if you maintain several projects. 
+> 📍It is always preferable to use an alias file (macOS) or shortcut file (Windows) instead of the component and thus store the originals in a single copy. Updates will be simplified especially if you maintain several projects. 
 
 # <a name="settings">Settings</a>
 
 The settings dialog is available in the menu associated with the cog wheel located in the title bar of the strip.   
 
-![settings] 
+![settings][] 
 
 In this dialogue, you can :
 
@@ -216,12 +215,11 @@ In this dialogue, you can :
 
 When you build your application, do not include the `4DPop` components (which, by definition, are not useful to the end user) so as not to increase the size of your executable. To do this, uncheck the `4DPop` components in the `Plugins & components` page of the `Build Application` dialog. 
 
-
 # <a name="compatible-components">Compatible Components</a>
 
 Some developers provide tools that are displayed in the 4DPop strip. You can access the [list of compatible components](https://github.com/topics/4dpop) referenced on Github (with the `4dpop` topic). 
 
-| Here are the ones I know:  | | | | |
+|Here are the ones I know:|||||
 |:----:|:----:|:----:|:----:|:----:|
 |[**4D SVG**\*](https://doc.4d.com/4Dv18/4D/18/4D-SVG-Component.100-4611717.en.html)|[**4D JSON Validator**](https://github.com/AdrienCagniant/4DPop-JSON-Validator)|[**chromo4D**](https://forums.4d.com/Post/EN/1576084/1/1576085#1576085)|[**RegexLab**](https://github.com/AJARProject/AJ_Tools_Regex)|[**Math4D**](https://forums.4d.com/Post/EN/31847250/1/31847251#31847251)|
 |[**ogResources Buddy**](https://www.protee.org/index.php/en/download-en/4d-free-bonus)|[**QS_Toolbox**](https://association-qualisoft.eu/qs_toolbox-description/)|
@@ -257,24 +255,24 @@ The manifest describes the elements of the component that will be available via 
 }
 ```
 
-| Attributes |    |      |    |
+|Attributes||  ||
 |------------|----|:----:|----|
-| `name`     | The name that will be displayed below the button | ① | Mandatory
-| `handler`  | The name of the ‘entry point’ method for your component. <br>I suggest that this name starts with an underscore (`_`) to avoid it interfering with the type ahead, as it is shared. | ② | Mandatory
-| `default`  | The name of the method to be executed when the user clicks on the strip's button | ③ ⑤| Optional if `tools`is defined
-| `tools`    | Collection of [tool objects](#tool) that will be displayed as a linked menu  | ④ ⑥
-| `popup`    | To force the display of a linked menu indicator even if there is only one tool  | ⑤
-| `ondrop`   | The name of the method to be executed at the time of a drop on the button | ③
-| `initproc` | The name of the method to be executed when the component is loaded | ③
-| `helptip`  | Text of help tip associated with button | ① 
-| `media`  (deprecated)  | File name of the image used for the button. |⑦| If this parameter is omitted, the file: `/RESOURCES/logo.svg` or `/RESOURCES/logo.png` is used if it exists; otherwise, a default image is used.
+|`name`  |The name that will be displayed below the button|①|Mandatory
+|`handler`|The name of the ‘entry point’ method for your component. <br>I suggest that this name starts with an underscore (`_`) to avoid it interfering with the type ahead, as it is shared.|②|Mandatory
+|`default`|The name of the method to be executed when the user clicks on the strip's button|③ ⑤|Optional if `tools`is defined
+|`tools` |Collection of [tool objects](#tool) that will be displayed as a linked menu|④ ⑥
+|`popup` |To force the display of a linked menu indicator even if there is only one tool|⑤
+|`ondrop`|The name of the method to be executed at the time of a drop on the button|③
+|`initproc`|The name of the method to be executed when the component is loaded|③
+|`helptip`|Text of help tip associated with button|① 
+|`media`  (deprecated)|File name of the image used for the button.|⑦|If this parameter is omitted, the file: `/RESOURCES/logo.svg` or `/RESOURCES/logo.png` is used if it exists; otherwise, a default image is used.
 
 ### <a name="tool">tool object</a>
 
-| Attributes |    |      |    |
+|Attributes||  ||
 |------------|----|:----:|----|
-| `name` | Name of the tool as it will appear in the menu | ① ④ ⑧| Mandatory if there is more than one `tool` 
-| `method` | The name of the method to run when the item is selected | ③ | Mandatory
+|`name`|Name of the tool as it will appear in the menu|① ④ ⑧|Mandatory if there is more than one `tool` 
+|`method`|The name of the method to run when the item is selected|③|Mandatory
 
 <hr>
 
@@ -315,17 +313,17 @@ We welcome contributions to 4DPop! To contribute, please follow these steps:
 
 1. [Fork the repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
 2. Create a new branch:
-    ```$
-    git checkout -b my-feature-branch
-    ```
+```powershell
+$ git checkout -b my-feature-branch
+```
 3. Make your changes and commit them:
-    ```$
-    git commit -m "Add my feature"
-    ```
+```powershell
+$ git commit -m "Add my feature"
+```
 4. Push to the branch:
-    ```$
-    git push origin my-feature-branch
-    ```
+```powershell
+$ git push origin my-feature-branch
+```
 5. [Create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
 
 For more details, please refer to our [contributing guidelines](CONTRIBUTING.md).
